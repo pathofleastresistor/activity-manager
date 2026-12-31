@@ -1,0 +1,30 @@
+{
+  "title": "Activity Manager",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Aktivitätenliste erstellen",
+        "description": "Gib einen Namen für diese Aktivitätenliste ein (z. B. Zuhause oder Freunde).",
+        "data": {
+          "name": "Listenname"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Eine Liste mit diesem Namen ist bereits vorhanden."
+    },
+    "error": {
+      "name_required": "Der Listenname darf nicht leer sein."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Aktivitätenliste umbenennen",
+        "data": {
+          "name": "Listenname"
+        }
+      }
+    }
+  }
+}
